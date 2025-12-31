@@ -1,0 +1,52 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "do washes",
+      "description": "",
+      "category": "other",
+      "dueDate": "2025-12-26",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "title": "wash dishes",
+      "description": "now",
+      "category": "other",
+      "dueDate": "",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "title": "new",
+      "description": "hbdolbm",
+      "category": "personal",
+      "dueDate": "2025-12-11",
+      "completed": false
+    },
+    {
+      "id": "4",
+      "title": "laundary",
+      "description": "do laundary",
+      "category": "personal",
+      "dueDate": "",
+      "completed": true
+    },
+    {
+      "id": "5",
+      "title": "study",
+      "description": "study for exam",
+      "category": "personal",
+      "dueDate": "2025-12-25",
+      "completed": true
+    },
+    {
+      "id": "d73a",
+      "title": "study",
+      "description": "web lab",
+      "category": "work",
+      "dueDate": "2025-12-26",
+      "completed": false
+    }
+  ]
+}

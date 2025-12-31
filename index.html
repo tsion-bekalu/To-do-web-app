@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JSON Server To-Do</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <h1>To-Do</h1>
+      <div class="controls">
+        <select id="categoryFilter">
+          <option value="">All categories</option>
+          <option value="work">Work</option>
+          <option value="personal">Personal</option>
+          <option value="health">Health</option>
+          <option value="other">Other</option>
+        </select>
+        <select id="sortSelect">
+          <option value="">Sort by</option>
+          <option value="title:asc">Title (A→Z)</option>
+          <option value="dueDate:asc">Due date (soonest)</option>
+        </select>
+        <button id="themeToggle" aria-label="Toggle dark theme">
+          <p>🌙</p>
+          <p>☀️</p>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Add task</h2>
+        <form id="todoForm" class="grid">
+          <input type="text" id="title" placeholder="Title" required />
+          <input type="text" id="description" placeholder="Description" />
+          <select id="category">
+            <option value="work">Work</option>
+            <option value="personal">Personal</option>
+            <option value="health">Health</option>
+            <option value="other">Other</option>
+          </select>
+          <input type="date" id="dueDate" required />
+          <button type="submit" class="primary">Add</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Tasks</h2>
+        <div id="todos" class="cards"></div>
+      </section>
+    </main>
+
+    <template id="todoTemplate">
+      <article class="todo-card">
+        <header class="todo-header">
+          <div class="left">
+            <input type="checkbox" class="completeToggle" />
+            <span class="title"></span>
+          </div>
+          <div class="right">
+            <span class="badge category"></span>
+            <span class="due"></span>
+          </div>
+        </header>
+        <p class="desc"></p>
+        <footer class="actions">
+          <button class="edit">Edit</button>
+          <button class="delete danger">Delete</button>
+        </footer>
+
+        <form class="editForm hidden grid">
+          <input type="text" name="title" placeholder="Title" required />
+          <input type="text" name="description" placeholder="Description" />
+          <select name="category" required>
+            <option value="work">Work</option>
+            <option value="personal">Personal</option>
+            <option value="health">Health</option>
+            <option value="other">Other</option>
+          </select>
+          <input type="date" name="dueDate" required />
+          <div class="editActions">
+            <button type="submit" class="primary">Save</button>
+            <button type="button" class="cancel">Cancel</button>
+          </div>
+        </form>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
